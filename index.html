@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard de Ejemplo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- MENÚ SUPERIOR -->
+  <header class="topbar">
+    <div class="logo">
+      MiEmpresa
+    </div>
+
+    <div class="user-menu">
+      <img 
+        id="avatarBtn"
+        src="https://randomuser.me/api/portraits/men/32.jpg" 
+        alt="Avatar de usuario"
+        class="avatar"
+      >
+
+      <div id="dropdownMenu" class="dropdown">
+        <a href="#">Mi perfil</a>
+        <a href="#">Configuración</a>
+        <a href="#">Cerrar sesión</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h3>Menú</h3>
+
+      <a href="#">Dashboard</a>
+      <a href="#">Usuarios</a>
+      <a href="#">Reportes</a>
+      <a href="#">Productos</a>
+      <a href="#">Configuración</a>
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="content">
+      <h1>Bienvenido al Dashboard</h1>
+
+      <p>
+        Este es un ejemplo básico de dashboard usando HTML, CSS y JavaScript.
+      </p>
+
+      <section class="cards">
+        <div class="card">
+          <h2>Usuarios</h2>
+          <p>125 registrados</p>
+        </div>
+
+        <div class="card">
+          <h2>Ventas</h2>
+          <p>$850.000</p>
+        </div>
+
+        <div class="card">
+          <h2>Pedidos</h2>
+          <p>43 pendientes</p>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 MiEmpresa. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
